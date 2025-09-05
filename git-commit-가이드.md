@@ -76,6 +76,6 @@ BREAKING CHANGE, PR, commit, ISSUE 번호를 참조할 때 사용합니다.
 2. `BREAKING CHANGE`: 하위 호환성 파괴 알림, 배포/마이그레이션 주의 알림
 3. `PR`: Github에서 `#<숫자>`로 참조 가능
 4. `commit`: commit HASH를 기입하여 참조 가능 (ex: `commit <commitHASH>`, 브랜치 이름)
-5. `ISSUE 번호`: Github에서 `#<숫자>`로 참조 가능
+5. `ISSUE 번호`: Github에서 `#<숫자>`로 참조 가능, `Closes #번호` 같은 키워드 사용 시 commit시 해당 이슈가 닫힘 or PR 본문에 작성시 merge 완료후 해당 이슈가 닫힘
 
 ---
