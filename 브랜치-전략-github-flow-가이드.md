@@ -3,7 +3,7 @@
 
 # GitHub Flow
 
-## 🚀 GitHub Flow의 핵심 개념
+## GitHub Flow의 핵심 개념
 
 1. **main 브랜치가 항상 배포 가능한 상태**
 
@@ -29,7 +29,7 @@
 
 ---
 
-## 📌 GitHub Flow 작업 흐름
+## GitHub Flow 작업 흐름
 
 1. 새 브랜치 생성
 
@@ -44,7 +44,7 @@
 
 ---
 
-## 🔒 Branch Protection Rule 적용
+## Branch Protection Rule 적용
 
 1. **Merge 전 Pull Request 필수**
    → 직접 main에 푸시하지 못하도록 제한
@@ -57,7 +57,7 @@
 
 ---
 
-## 🌿 Branch Naming 원칙
+## Branch Naming 원칙
 
 1. 모든 작업은 **main 브랜치에서 분기**
 2. 브랜치 이름은 **`feat`** 또는 **`fix`** 만 사용
@@ -69,3 +69,7 @@
 3. 네이밍 규칙: **소문자와 하이픈(-)** 사용
 
 ---
+
+## 작업시 주의사항
+
+1. 항상 하루 작업 전 remote repository main branch를 local repositorty로 pull하고 시작한다. (conflict 예방)
