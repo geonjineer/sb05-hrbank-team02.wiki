@@ -9,9 +9,9 @@
 
 ```
 <type>(<scope>) : <subject> 
-<빈줄>`
+<빈줄>
 <body>
-<빈줄>`
+<빈줄>
 <footer>
 ```
 
@@ -21,14 +21,14 @@
 
 ## `<type>`
 
-* feat: 새로운 기능 추가
-* fix: 버그 수정
-* docs: 문서(README, 주석등) 수정
-* style: 코드 포맷팅, 괄호, 공백등 코드 로직에 영향을 주지 않는 변경
-* refactor: 기능 동작 변경 없이 코드 구조만 개선
-* test: 테스트 코드 추가, 수정
-* chore: 빌드/배포 시스템설정, 패키지 업데이트, 라이브러리등 잡다한 기타설정 변경
-* ci: CI/CD등 관련한 작업
+* `feat`: 새로운 기능 추가
+* `fix`: 버그 수정
+* `docs`: 문서(README, 주석등) 수정
+* `style`: 코드 포맷팅, 괄호, 공백등 코드 로직에 영향을 주지 않는 변경
+* `refactor`: 기능 동작 변경 없이 코드 구조만 개선
+* `test`: 테스트 코드 추가, 수정
+* `chore`: 빌드/배포 시스템설정, 패키지 업데이트, 라이브러리등 잡다한 기타설정 변경
+* `ci`: CI/CD등 관련한 작업
 
 ---
 
@@ -73,11 +73,9 @@
 BREAKING CHANGE, PR, commit, ISSUE 번호를 참조할 때 사용합니다.
 
 1. 영향 범위: 영향을 받는 기능/사용자/외부 API/DB/모듈/사용자 범위
-2. BREAKING CHANGE: 하위 호환성 파괴 알림, 배포/마이그레이션 주의 알림
-3. PR: Github에서 `#<숫자>`로 참조 가능
-4. commit: commit HASH를 기입하여 참조 가능 (ex: `commit <commitHASH>`, 브랜치 이름)
-5. ISSUE 번호: Github에서 `#<숫자>`로 참조 가능
+2. `BREAKING CHANGE`: 하위 호환성 파괴 알림, 배포/마이그레이션 주의 알림
+3. `PR`: Github에서 `#<숫자>`로 참조 가능
+4. `commit`: commit HASH를 기입하여 참조 가능 (ex: `commit <commitHASH>`, 브랜치 이름)
+5. `ISSUE 번호`: Github에서 `#<숫자>`로 참조 가능
 
 ---
-
-👉 혹시 이거를 바로 **`.gitmessage` 템플릿** 형식으로 만들어드릴까요?
