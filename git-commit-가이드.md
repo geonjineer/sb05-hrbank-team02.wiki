@@ -9,9 +9,9 @@
 
 ```
 <type>(<scope>) : <subject> 
-
+<빈줄>`
 <body>
-
+<빈줄>`
 <footer>
 ```
 
